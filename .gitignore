@@ -16,3 +16,6 @@ __pycache__/
 # izlazni fajlovi alata
 output/
 *.xlsx
+
+# pravila rada (interno)
+PRAVILA_RADA.md
