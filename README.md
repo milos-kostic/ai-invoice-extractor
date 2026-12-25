@@ -3,6 +3,8 @@
 Turn a folder of invoices (digital PDFs, scanned PDFs, photos) into one clean Excel file,
 with automatic checks that tell you which invoices need a second look.
 
+![Invoices to Excel, automatically checked](docs/demo.png)
+
 Built for small businesses and bookkeepers who still retype invoices by hand.
 Works offline by default; an optional AI mode handles unusual layouts.
 
